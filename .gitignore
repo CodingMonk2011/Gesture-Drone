@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Sensitive/local data
+.env
+data/raw/
+recordings/
+
+# System files
+.DS_Store
+Thumbs.db
